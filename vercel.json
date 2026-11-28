@@ -74,6 +74,46 @@
       "destination": "/md/glossary.md"
     },
     {
+      "source": "/insights",
+      "destination": "/insights/index.html"
+    },
+    {
+      "source": "/insights.md",
+      "destination": "/md/insights/index.md"
+    },
+    {
+      "source": "/insights/ebt-vs-cbta",
+      "destination": "/insights/ebt-vs-cbta.html"
+    },
+    {
+      "source": "/insights/ebt-vs-cbta.md",
+      "destination": "/md/insights/ebt-vs-cbta.md"
+    },
+    {
+      "source": "/insights/icao-nine-pilot-competencies",
+      "destination": "/insights/icao-nine-pilot-competencies.html"
+    },
+    {
+      "source": "/insights/icao-nine-pilot-competencies.md",
+      "destination": "/md/insights/icao-nine-pilot-competencies.md"
+    },
+    {
+      "source": "/insights/easa-ebt-implementation-steps",
+      "destination": "/insights/easa-ebt-implementation-steps.html"
+    },
+    {
+      "source": "/insights/easa-ebt-implementation-steps.md",
+      "destination": "/md/insights/easa-ebt-implementation-steps.md"
+    },
+    {
+      "source": "/insights/what-is-a-training-management-system",
+      "destination": "/insights/what-is-a-training-management-system.html"
+    },
+    {
+      "source": "/insights/what-is-a-training-management-system.md",
+      "destination": "/md/insights/what-is-a-training-management-system.md"
+    },
+    {
       "source": "/favicon.ico",
       "destination": "/favicon-96.png"
     }
@@ -189,6 +229,71 @@
         {
           "key": "Link",
           "value": "<https://aero-strat.com/glossary>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/insights.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://aero-strat.com/insights>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/insights/ebt-vs-cbta.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://aero-strat.com/insights/ebt-vs-cbta>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/insights/icao-nine-pilot-competencies.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://aero-strat.com/insights/icao-nine-pilot-competencies>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/insights/easa-ebt-implementation-steps.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://aero-strat.com/insights/easa-ebt-implementation-steps>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/insights/what-is-a-training-management-system.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://aero-strat.com/insights/what-is-a-training-management-system>; rel=\"canonical\""
         }
       ]
     },

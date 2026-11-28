@@ -73,6 +73,15 @@ AeroStrat is building one connected technology ecosystem for airline operations 
 
 **How do I see it?** Book a 30-minute walkthrough on your own check forms and crew data at https://aero-strat.com/contact or email info@aero-strat.com. AeroStrat replies within one business day.
 
+<!-- INSIGHTS:START -->
+## Insights
+
+- [EBT vs CBTA: what's the difference?](https://aero-strat.com/insights/ebt-vs-cbta.md): EBT and CBTA are related but not the same. How competency-based training and assessment works, how evidence-based training applies it to recurrent pilot training, and what changes for an airline.
+- [The ICAO nine pilot competencies explained](https://aero-strat.com/insights/icao-nine-pilot-competencies.md): The nine pilot competencies used in CBTA and EBT, from application of knowledge to workload management: what each one means, what an instructor looks for, and how they are graded.
+- [How to implement EASA EBT, step by step](https://aero-strat.com/insights/easa-ebt-implementation-steps.md): A practical route from conventional recurrent training to EASA evidence-based training: the four stages, the work in each, what the authority looks for, and the data you need along the way.
+- [What a training management system (TMS) does for an airline](https://aero-strat.com/insights/what-is-a-training-management-system.md): What an airline training management system does: validity tracking, planning, recurrent training, records and audit. How it differs from an LMS, and what to look for when choosing one.
+<!-- INSIGHTS:END -->
+
 ## Pages
 
 - [Home](https://aero-strat.com/index.md): Company overview.

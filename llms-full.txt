@@ -707,3 +707,316 @@ Book a walkthrough, send one of your check forms and see how it grades in AeroSt
 
 - **For AeroStrat TMS:** your crew list, your current training records and the training rules in your OM-D.
 - **For AeroStrat EBT/CBTA:** your EBT stage and plans, your check forms, and what AeroStrat needs from you to set up: your forms and competency mapping, your standards, your instructor ranks, and the training managers who receive alerts.
+
+<!-- INSIGHTS:START -->
+
+---
+
+# EBT vs CBTA: what's the difference?
+
+Canonical page: https://aero-strat.com/insights/ebt-vs-cbta
+
+> Competency-based training and assessment (CBTA) is the general method: train and assess people against defined competencies instead of hours and checklists. Evidence-based training (EBT) is CBTA applied to recurrent airline pilot training, with the training content chosen from operational and safety evidence. Every EBT programme is CBTA; not every CBTA programme is EBT.
+
+## The short answer
+
+| | CBTA | EBT |
+|---|---|---|
+| What it is | A method for designing training and assessment around competencies | A recurrent training programme for airline pilots built on that method |
+| ICAO reference | PANS-TRG (Doc 9868) | Manual of Evidence-based Training (Doc 9995), applying PANS-TRG |
+| Who it covers | Pilots, cabin crew, instructors, air traffic controllers, maintenance staff and other roles | Airline pilots in recurrent training and checking |
+| Where it starts | Initial, type rating and recurrent training | After type rating, in the recurrent cycle |
+| What decides the content | The competencies and the standard of performance for the role | The competencies, plus evidence from training and operational data about where risk lies |
+
+## What CBTA means
+
+Competency-based training and assessment starts from a simple idea: a qualified person should be able to show the competencies the job needs, to a defined standard, in realistic conditions. Training is designed backwards from that standard rather than forwards from a syllabus of hours.
+
+ICAO sets out the method in the Procedures for Air Navigation Services – Training (PANS-TRG, Doc 9868). Amendment 5, applicable from 5 November 2020, gave it a common vocabulary and a generic design method, and included an ICAO competency framework for aeroplane pilots. Each airline adapts that framework to its own operation and has the result accepted by its authority.
+
+In a CBTA programme:
+
+- Each [competency](https://aero-strat.com/glossary#competency) is described by [observable behaviours](https://aero-strat.com/glossary#observable-behaviour), the things an instructor can actually see a trainee do.
+- Assessment grades each competency against those behaviours, not against a single pass or fail for the whole session.
+- Training continues until the standard is shown, so time in training follows performance rather than the other way round.
+- Instructors are trained and standardised so that the same performance gets the same grade.
+
+The multi-crew pilot licence (MPL) was the first licence built on CBTA from the first lesson. Today the same approach is used for type ratings, instructor qualification, cabin crew and other aviation roles.
+
+## What EBT adds
+
+Evidence-based training is CBTA applied to one specific problem: the recurrent training and checking of airline pilots who already hold a type rating.
+
+Traditional recurrent training repeats a fixed list of manoeuvres, many of them inherited from the era of earlier jet aircraft, at each proficiency check: train, then check. ICAO's Manual of Evidence-based Training (Doc 9995) changed the question from "which manoeuvres should be repeated?" to "what does the evidence say pilots need to be good at today?". The evidence comes from accident and incident analysis, flight data, training data and the operator's own safety reports.
+
+An EBT programme therefore:
+
+- Runs in [modules](https://aero-strat.com/glossary#ebt-module), each normally made up of an evaluation phase, manoeuvres training and scenario-based training.
+- Starts each module with an [evaluation phase](https://aero-strat.com/glossary#eval): a realistic line scenario that shows what the rest of the session should focus on. Check, then train.
+- Grades the [nine pilot competencies](https://aero-strat.com/insights/icao-nine-pilot-competencies), usually on a five-point scale, from observed behaviour.
+- Builds scenarios with [threat and error management (TEM)](https://aero-strat.com/glossary#tem) and covers every competency and training topic over a multi-year programme, usually three years.
+- Uses the airline's own training data to adjust what is trained next, for the pilot, the cohort and the fleet.
+
+## Where they overlap, and where they don't
+
+They share the same building blocks: the competency framework, observable behaviours, a grading scale and standardised instructors. The difference is scope and purpose.
+
+- **Scope:** CBTA is a design method for any aviation role and any stage of training. EBT is one programme, for recurrent pilot training.
+- **Content selection:** a CBTA course trains to the competencies of the role. EBT also asks which threats and failures matter most now, and selects training topics from that evidence.
+- **Regulatory route:** in Europe, EBT is a specific alternative to conventional recurrent training and checking, approved by the authority under the Air Operations rules (ORO.FC.231 and ORO.FC.232). CBTA principles also appear in many other parts of the rules.
+
+## What it means for a training department
+
+Moving from conventional checking to EBT is not only a change of forms. It changes what the training department has to keep track of:
+
+1. **Evidence behind each grade.** A competency grade needs the observed behaviours that justify it, not just a number.
+2. **Trends, not single checks.** EBT expects the department to see whether a weakness belongs to one pilot or to a whole cohort, and to adjust the next cycle.
+3. **Instructor consistency.** The authority expects proof that instructors grade to one standard, known as [instructor concordance](https://aero-strat.com/glossary#concordance).
+4. **A staged transition.** Most airlines move through [EBT principles, Mixed EBT and then Baseline EBT](https://aero-strat.com/insights/easa-ebt-implementation-steps) rather than switching in one step.
+
+Paper forms and spreadsheets can record the grades, but the analysis EBT asks for is then done by hand. [AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) grades every check against the nine competencies on the airline's own forms, keeps the evidence behind each grade, and turns every submission into pilot, cohort and fleet analytics. It supports each stage of the transition on one record.
+
+## Sources
+
+- ICAO, Procedures for Air Navigation Services – Training (PANS-TRG, Doc 9868), Third Edition 2020, including Amendment 5. Amendments listed at https://www.icao.int/amendments-and-manuals-amendments
+- ICAO, Manual of Evidence-based Training (Doc 9995).
+- EASA, Evidence-based training (EBT): https://www.easa.europa.eu/evidence-based-training-ebt
+- Regulation (EU) No 965/2012, Annex III (Part-ORO), ORO.FC.231 Evidence-based training. Consolidated text, for example via the UK CAA regulatory library: https://regulatorylibrary.caa.co.uk/965-2012/Content/Regs/04000_OROFC231_Evidence-based_training.htm
+
+---
+
+# The ICAO nine pilot competencies explained
+
+Canonical page: https://aero-strat.com/insights/icao-nine-pilot-competencies
+
+> ICAO and IATA describe airline pilot performance with nine core competencies. In competency-based training and assessment (CBTA) and evidence-based training (EBT), an instructor grades each one separately, from the behaviours seen in the simulator or on the line. This guide explains each competency in plain English and how the grades are used.
+
+## Where the nine competencies come from
+
+ICAO published its competency framework for aeroplane pilots in the Procedures for Air Navigation Services – Training (PANS-TRG, Doc 9868), and the Manual of Evidence-based Training (Doc 9995) uses it for recurrent training. The original framework had eight competencies. Application of knowledge (KNO) was added as the ninth, so a pilot's technical knowledge is assessed in the same way as the other competencies.
+
+Each airline adapts the framework to its own operation, keeps the competencies and observable behaviours it needs, and has the result accepted by its authority. IATA publishes guidance that numbers and words the observable behaviours, which many operators use as their reference.
+
+## The nine competencies at a glance
+
+| Code | Competency | In one line |
+|---|---|---|
+| KNO | Application of knowledge | Knows the aircraft, the procedures and the operating environment, and uses that knowledge |
+| PRO | Application of procedures and compliance with regulations | Follows the right procedure, in the right way, within the rules |
+| COM | Communication | Shares and confirms information clearly, inside and outside the flight deck |
+| FPA | Aeroplane flight path management, automation | Controls the flight path through the automation, at the right level |
+| FPM | Aeroplane flight path management, manual control | Flies the aircraft accurately and smoothly by hand |
+| LTW | Leadership and teamwork | Works with and leads the crew towards a shared goal |
+| PSD | Problem solving and decision making | Finds the real problem, weighs options and decides in time |
+| SAW | Situation awareness and management of information | Knows what is happening, what it means and what comes next |
+| WLM | Workload management | Plans, prioritises and shares tasks so nothing is dropped |
+
+## Each competency, in plain English
+
+### Application of knowledge (KNO)
+
+The pilot knows the aircraft systems, limitations, performance, procedures, regulations and the environment the airline operates in, and can apply that knowledge to the situation in front of them. An instructor sees it when a pilot explains why a system behaves as it does, or anticipates a limitation before it is reached.
+
+### Application of procedures and compliance with regulations (PRO)
+
+The pilot identifies the procedure that applies, follows it correctly and on time, and stays within regulations and the airline's standard operating procedures. It includes using checklists properly and knowing when a situation is not covered by a procedure.
+
+### Communication (COM)
+
+The pilot communicates clearly and at the right moment: briefing, asking, confirming that a message was understood, and speaking up when something is wrong. It covers the other pilot, cabin crew, air traffic control and anyone else involved, and includes non-verbal communication and listening.
+
+### Aeroplane flight path management, automation (FPA)
+
+The pilot uses the autopilot, flight director and flight management system to control the flight path, chooses the appropriate level of automation, monitors what the automation is doing, and steps in when the flight path deviates.
+
+### Aeroplane flight path management, manual control (FPM)
+
+The pilot flies the aircraft by hand accurately and smoothly, keeps it within the intended flight path and energy state, and recovers from deviations. Manual handling stays a separate competency because skills fade when automation does most of the flying.
+
+### Leadership and teamwork (LTW)
+
+The pilot builds a working atmosphere where the crew shares information, takes initiative and accepts responsibility. The captain leads; the first officer supports and challenges when needed. Both are assessed on how they help the crew reach the goal together.
+
+### Problem solving and decision making (PSD)
+
+The pilot identifies the real problem, gathers the information needed, considers the options and risks, decides at the right time, and reviews the decision as the situation develops. It is often seen most clearly in non-normal and unexpected scenarios.
+
+### Situation awareness and management of information (SAW)
+
+The pilot perceives what is going on with the aircraft, the crew and the environment, understands what it means, and anticipates what might happen next. It includes managing the flow of information so the important things are not lost.
+
+### Workload management (WLM)
+
+The pilot plans and prioritises tasks, manages time, delegates, uses the resources available and stays in control when the workload rises. Good workload management protects the other competencies when the situation is busy.
+
+## How the competencies are graded
+
+In an EBT or CBTA session the instructor watches for observable behaviours (OBs), the specific actions that show a competency. Each competency has several. The instructor records which behaviours were seen, how often, and what they led to, then gives each competency a grade.
+
+- **One grade per competency.** EBT commonly uses a five-point scale, 1 to 5, as defined in the airline's manual. A low grade in one competency is visible on its own instead of being hidden in an overall pass.
+- **Evidence, not impression.** A grade should be supported by the behaviours observed. Many airlines require written evidence for any grade at the bottom of the scale.
+- **Threat and error management.** Scenarios are built around threats and errors, and the outcome (managed, mismanaged, undesired aircraft state) feeds the grade.
+- **The instructor decides.** Tools can recommend a grade from the evidence, but the instructor sets the final one.
+
+## Why separate grades matter
+
+Separate competency grades turn a check into data. Across a cohort, a training department can see whether a weak result in, for example, workload management belongs to one pilot or to the whole class, and adjust the next recurrent cycle. That is the loop EBT is built on.
+
+[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) grades every check against the nine competencies with all 73 observable behaviours in IATA's wording and numbering, recommends a grade from the evidence, and shows the results for the pilot, the cohort and the fleet. For definitions of the terms used here, see the [EBT and CBTA glossary](https://aero-strat.com/glossary#competencies).
+
+## Sources
+
+- ICAO, Procedures for Air Navigation Services – Training (PANS-TRG, Doc 9868), Third Edition 2020, competency framework for aeroplane pilots. Amendments listed at https://www.icao.int/amendments-and-manuals-amendments
+- ICAO, Manual of Evidence-based Training (Doc 9995).
+- IATA, Evidence-Based Training Implementation Guide and related guidance on competencies and observable behaviours.
+- EASA, Evidence-based training (EBT), including the EASA EBT Manual: https://www.easa.europa.eu/evidence-based-training-ebt
+
+---
+
+# How to implement EASA EBT, step by step
+
+Canonical page: https://aero-strat.com/insights/easa-ebt-implementation-steps
+
+> Most airlines move to evidence-based training (EBT) in stages: from conventional "train, then check", to EBT principles, to Mixed EBT, and finally to Baseline EBT approved under ORO.FC.231. This guide sets out the steps, what each stage needs, and the records that make the authority's approval easier.
+
+This is general guidance, not regulatory advice. The requirements and acceptable means of compliance change over time; check the current EASA rules, AMC and GM, and agree the plan with your competent authority.
+
+## The rules in one paragraph
+
+In the EASA system, recurrent training and checking for airline pilots is set out in the Air Operations Regulation, Regulation (EU) No 965/2012, Part-ORO. ORO.FC.230 describes conventional recurrent training and checking. ORO.FC.231 allows an operator to replace it with an EBT programme approved by the authority, and ORO.FC.232 sets out the assessment and training topics the programme has to cover. EASA's AMC and GM, and the EASA EBT Manual, explain how. Before full EBT, EASA guidance also allows a mixed implementation, where part of the recurrent programme is dedicated to EBT while the operator and licence proficiency checks are kept.
+
+## The four stages
+
+| Stage | Name | In practice |
+|---|---|---|
+| 0 | Conventional | Train, then check. Items graded pass or fail against flight tolerances. |
+| 1 | EBT principles | Check, then train. A Day 1 check comes first; Day 2 training is planned from what it found. Competencies graded 1 to 5. |
+| 2 | Mixed EBT | EBT modules alongside the conventional programme. The licence is still revalidated by a proficiency check. |
+| 3 | Baseline EBT | Recurrent training fully dedicated to EBT under ORO.FC.231. The EBT programme revalidates the licence. |
+
+Enhanced EBT, which adapts the programme with the operator's own flight and safety data, can follow once Baseline EBT is running.
+
+## Step by step
+
+### 1. Decide the target and appoint an owner
+
+Agree with the accountable manager which stage you are aiming for and by when, and name one person who owns the programme. Talk to the authority early: tell them your plan and ask how they want to see it.
+
+### 2. Run a gap analysis
+
+Compare your current OM-D, forms, instructor qualifications and records with what the target stage requires. Typical gaps are a competency framework that is not yet adapted, forms that grade manoeuvres instead of competencies, instructors not yet trained to grade by behaviour, and records that cannot show trends.
+
+### 3. Adapt the competency framework
+
+Start from the ICAO framework of [nine pilot competencies](https://aero-strat.com/insights/icao-nine-pilot-competencies) and the observable behaviours, and adapt it to your operation and fleet. Define the grading scale and what each grade means. This becomes the reference for every form, every instructor and every report.
+
+### 4. Train and standardise instructors
+
+Instructors need to observe, record behaviours, grade each competency and debrief with facilitation instead of only correcting. Plan initial training, then keep checking that instructors grade the same performance the same way. EBT expects an instructor concordance programme, so collect each instructor's grades from the start.
+
+### 5. Move to EBT principles (Stage 1)
+
+Change the order of the session: Day 1 checks first, Day 2 trains what Day 1 found. Grade the nine competencies alongside the existing items. This builds the habits and the data you need for the next stages, with little regulatory change.
+
+### 6. Build the data loop
+
+From the first graded session, collect the competency grades, the behaviours behind them and the outcomes of each scenario. Review them by pilot, by cohort and by fleet. EBT is built on this loop: training data shows what the next cycle should focus on, and the authority will want to see how you use it.
+
+### 7. Design the modules and the programme
+
+For Mixed and Baseline EBT, design modules with an [evaluation phase](https://aero-strat.com/glossary#eval), [manoeuvres training](https://aero-strat.com/glossary#mt) and [scenario-based training](https://aero-strat.com/glossary#sbt), and plan a multi-year programme, usually three years, that covers every competency and every assessment and training topic in ORO.FC.232 at the frequency required.
+
+### 8. Start Mixed EBT (Stage 2)
+
+Introduce EBT modules while keeping the operator and licence proficiency checks. Use this stage to prove the modules, the grading and the data loop, and to give instructors experience before the checks are removed.
+
+### 9. Apply for Baseline EBT (Stage 3)
+
+Submit the EBT programme to the authority for approval under ORO.FC.231. Expect to show the programme design, instructor qualification and concordance, the grading system, how training data is collected and analysed, and how the programme adapts. Once approved, the EBT programme replaces the separate proficiency checks for licence revalidation.
+
+### 10. Keep improving
+
+Review results every cycle. Adjust scenarios and emphasis when cohort data shows a trend, keep instructors standardised, and consider Enhanced EBT once you can feed in your own flight and safety data.
+
+## What makes approval easier
+
+- **Clean records from day one.** Every grade with the behaviours behind it, every edit logged, every report signed.
+- **Visible instructor concordance.** Each instructor's grades compared with the fleet, with action taken where they drift.
+- **Evidence of the loop.** Examples where cohort data changed what was trained next.
+- **One source of truth.** Forms, records and validity in one place, so an audit does not depend on spreadsheets.
+
+[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) supports every stage natively, from conventional checks to Baseline EBT, on the same pilot records, and each airline moves up stages with its history intact. [AeroStrat TMS](https://aero-strat.com/tms) tracks validity and plans the recurrent programme. See the [implementation stages in the glossary](https://aero-strat.com/glossary#stages) for short definitions.
+
+## Sources
+
+- Regulation (EU) No 965/2012 (Air Operations), Annex III Part-ORO: ORO.FC.230, ORO.FC.231 and ORO.FC.232, with the related AMC and GM. ORO.FC.231 text, for example via the UK CAA regulatory library: https://regulatorylibrary.caa.co.uk/965-2012/Content/Regs/04000_OROFC231_Evidence-based_training.htm
+- EASA, Evidence-based training (EBT), including the EASA EBT Manual and guidance on mixed implementation: https://www.easa.europa.eu/evidence-based-training-ebt
+- ICAO, Manual of Evidence-based Training (Doc 9995).
+
+---
+
+# What a training management system (TMS) does for an airline
+
+Canonical page: https://aero-strat.com/insights/what-is-a-training-management-system
+
+> An airline training management system (TMS) keeps every crew member current. It tracks licences, medicals, checks and courses, plans renewals before they expire, records every training event, and gives the authority and auditors the evidence they ask for. It is not the same as a learning management system (LMS), which delivers e-learning.
+
+## The problem a TMS solves
+
+Every pilot carries a set of validities: licence and type rating, medical certificate, proficiency checks, line checks, recurrent ground training, dangerous goods, safety and emergency procedures, and more. Each has its own interval, its own grace rules and its own way of being renewed, set out in the airline's Operations Manual Part D (OM-D) and the authority's rules.
+
+Multiply that by every crew member and every fleet, and the training department is managing thousands of expiry dates. If one lapses, that crew member cannot operate until it is renewed. Spreadsheets and calendar reminders work for a small team, but they break as the airline grows, and they make every audit a search through files.
+
+## What a TMS does
+
+### 1. Tracks validity
+
+The TMS holds every licence, medical, check and course for each crew member, with the rules for when it expires. It shows the status of each item at a glance: valid, due soon, critical, expired or missing.
+
+### 2. Plans renewals
+
+From the validity data it shows who needs which check or course, and by when. Planners use it to book simulator sessions, classroom courses and line checks early enough that nothing expires, and to balance training against the roster.
+
+### 3. Runs the recurrent programme
+
+It organises recurrent training as cycles, modules or sessions, assigns instructors and trainees, and keeps the programme aligned with the OM-D, including evidence-based training (EBT) programmes where the airline runs them.
+
+### 4. Keeps the training record
+
+Every completed training event and assessment is recorded against the crew member, with the date, the instructor, the result and the supporting documents. The record is the evidence the authority relies on, so it has to be complete, retained for the required period and protected against undocumented changes.
+
+### 5. Supports audit and oversight
+
+When the authority, an IOSA auditor or the airline's own compliance team asks "show me", the TMS produces the answer: who was trained, when, by whom, against which standard, and what is due next.
+
+## TMS vs LMS
+
+| | Training management system (TMS) | Learning management system (LMS) |
+|---|---|---|
+| Main job | Keep crew current and compliant | Deliver and track e-learning |
+| Typical content | Validities, plans, schedules, assessments, records | Courses, videos, SCORM packages, quizzes |
+| Main users | Training managers, planners, instructors, compliance | Trainees completing courses |
+| Question it answers | "Who needs what, by when, and can we prove it?" | "Has this person completed this course?" |
+
+Many airlines use both: the LMS delivers the e-learning, and the TMS records the result as part of the crew member's validity and training record.
+
+## What to look for when choosing a TMS
+
+1. **Configured to your OM-D and authority.** Validity rules, intervals and forms should match your manual, not a generic template.
+2. **A clear daily picture.** The system should tell planners what needs action today, sorted by urgency.
+3. **One crew record.** Training, checks, competency grades and validity on one record, so data is not typed twice.
+4. **Audit-ready records.** Every change logged with who, when and why; full export of your data at any time.
+5. **Security and separation.** Each airline's data isolated, role-based access, and crew personal data handled under GDPR or the applicable law.
+6. **Support for EBT.** If you run or plan to run EBT, the TMS should plan modules and cycles and connect to competency grading.
+7. **Fast implementation.** A realistic plan from your manual and records to go-live, with clear ownership on both sides.
+
+## How AeroStrat approaches it
+
+[AeroStrat TMS](https://aero-strat.com/tms) manages pilot validity (licences, medicals, checks and courses), planning, recurrent training, records and audit in one system, configured to each airline's OM-D and authority. It gives planners a daily action list of renewals by status, and shares one crew list and one pilot record with [AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta), so competency grades and validity sit together. See [how the two work together](https://aero-strat.com/solutions), or the [glossary](https://aero-strat.com/glossary#tms) for short definitions of TMS, validity and training records.
+
+## Sources
+
+- Regulation (EU) No 965/2012 (Air Operations), Annex III Part-ORO, Subpart FC (flight crew training and checking) and the operator's records requirements.
+- IATA, IOSA Standards Manual, flight operations training and records provisions.
+- EASA, Evidence-based training (EBT): https://www.easa.europa.eu/evidence-based-training-ebt
+<!-- INSIGHTS:END -->
