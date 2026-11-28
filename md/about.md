@@ -22,6 +22,7 @@ Canonical page: https://aero-strat.com/about
 - F6S: https://www.f6s.com/aerostrat-ou
 - VC4A: https://vc4a.com/ventures/aerostrat/
 - StartupList Africa: https://startuplist.africa/startups/aerostrat
+- Wikidata: https://www.wikidata.org/wiki/Q142326810
 
 Not to be confused with: Aerostrat, the US aviation maintenance-software company owned by AAR. AeroStrat OÜ (Tallinn, Estonia) is a separate, unrelated company.
 
