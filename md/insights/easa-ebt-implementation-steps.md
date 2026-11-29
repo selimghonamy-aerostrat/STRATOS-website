@@ -75,7 +75,7 @@ Review results every cycle. Adjust scenarios and emphasis when cohort data shows
 - **Evidence of the loop.** Examples where cohort data changed what was trained next.
 - **One source of truth.** Forms, records and validity in one place, so an audit does not depend on spreadsheets.
 
-[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) supports every stage natively, from conventional checks to Baseline EBT, on the same pilot records, and each airline moves up stages with its history intact. [AeroStrat TMS](https://aero-strat.com/tms) tracks validity and plans the recurrent programme [CONFIRM]. See the [implementation stages in the glossary](https://aero-strat.com/glossary#stages) for short definitions.
+[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) supports every stage natively, from conventional checks to Baseline EBT, on the same pilot records, and each airline moves up stages with its history intact. [AeroStrat TMS](https://aero-strat.com/tms) tracks validity and plans the recurrent programme. See the [implementation stages in the glossary](https://aero-strat.com/glossary#stages) for short definitions.
 
 ## Sources
 

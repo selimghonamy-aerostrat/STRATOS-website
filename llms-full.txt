@@ -1033,7 +1033,7 @@ In an EBT or CBTA session the instructor watches for observable behaviours (OBs)
 
 Separate competency grades turn a check into data. Across a cohort, a training department can see whether a weak result in, for example, workload management belongs to one pilot or to the whole class, and adjust the next recurrent cycle. That is the loop EBT is built on.
 
-[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) grades every check against the nine competencies and their 73 observable behaviours, in IATA's wording and numbering [CONFIRM], and shows the results for the pilot, the cohort and the fleet. Where the airline chooses AeroStrat's recommended grading system, it recommends each grade from the recorded evidence; the instructor confirms or changes it. Instructors set every final grade, and AeroStrat's AI analysis never grades pilots. For definitions of the terms used here, see the [EBT and CBTA glossary](https://aero-strat.com/glossary#competencies).
+[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) grades every check against the nine competencies and their 73 observable behaviours, in IATA's wording and numbering, and shows the results for the pilot, the cohort and the fleet. Where the airline chooses AeroStrat's recommended grading system, it recommends each grade from the recorded evidence; the instructor confirms or changes it. Instructors set every final grade, and AeroStrat's AI analysis never grades pilots. For definitions of the terms used here, see the [EBT and CBTA glossary](https://aero-strat.com/glossary#competencies).
 
 ## Sources
 
@@ -1116,7 +1116,7 @@ Review results every cycle. Adjust scenarios and emphasis when cohort data shows
 - **Evidence of the loop.** Examples where cohort data changed what was trained next.
 - **One source of truth.** Forms, records and validity in one place, so an audit does not depend on spreadsheets.
 
-[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) supports every stage natively, from conventional checks to Baseline EBT, on the same pilot records, and each airline moves up stages with its history intact. [AeroStrat TMS](https://aero-strat.com/tms) tracks validity and plans the recurrent programme [CONFIRM]. See the [implementation stages in the glossary](https://aero-strat.com/glossary#stages) for short definitions.
+[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) supports every stage natively, from conventional checks to Baseline EBT, on the same pilot records, and each airline moves up stages with its history intact. [AeroStrat TMS](https://aero-strat.com/tms) tracks validity and plans the recurrent programme. See the [implementation stages in the glossary](https://aero-strat.com/glossary#stages) for short definitions.
 
 ## Sources
 
@@ -1183,7 +1183,7 @@ Many airlines use both: the LMS delivers the e-learning, and the TMS records the
 
 ## How AeroStrat approaches it
 
-[AeroStrat TMS](https://aero-strat.com/tms) manages pilot validity (licences, medicals, checks and courses), planning, recurrent training, records and audit in one system, configured to each airline's OM-D and authority [CONFIRM]. It gives planners a daily action list of renewals by status [CONFIRM], and shares one crew list and one pilot record with [AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta), so competency grades and validity sit together [CONFIRM]. See [how the two work together](https://aero-strat.com/solutions), or the [glossary](https://aero-strat.com/glossary#tms) for short definitions of TMS, validity and training records.
+[AeroStrat TMS](https://aero-strat.com/tms) manages pilot validity (licences, medicals, checks and courses), planning, recurrent training, records and audit in one system, configured to each airline's OM-D and authority. It gives planners a daily action list of renewals by status, and shares one crew list and one pilot record with [AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta), so competency grades and validity sit together. See [how the two work together](https://aero-strat.com/solutions), or the [glossary](https://aero-strat.com/glossary#tms) for short definitions of TMS, validity and training records.
 
 ## Sources
 

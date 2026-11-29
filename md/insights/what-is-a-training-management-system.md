@@ -60,7 +60,7 @@ Many airlines use both: the LMS delivers the e-learning, and the TMS records the
 
 ## How AeroStrat approaches it
 
-[AeroStrat TMS](https://aero-strat.com/tms) manages pilot validity (licences, medicals, checks and courses), planning, recurrent training, records and audit in one system, configured to each airline's OM-D and authority [CONFIRM]. It gives planners a daily action list of renewals by status [CONFIRM], and shares one crew list and one pilot record with [AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta), so competency grades and validity sit together [CONFIRM]. See [how the two work together](https://aero-strat.com/solutions), or the [glossary](https://aero-strat.com/glossary#tms) for short definitions of TMS, validity and training records.
+[AeroStrat TMS](https://aero-strat.com/tms) manages pilot validity (licences, medicals, checks and courses), planning, recurrent training, records and audit in one system, configured to each airline's OM-D and authority. It gives planners a daily action list of renewals by status, and shares one crew list and one pilot record with [AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta), so competency grades and validity sit together. See [how the two work together](https://aero-strat.com/solutions), or the [glossary](https://aero-strat.com/glossary#tms) for short definitions of TMS, validity and training records.
 
 ## Sources
 
