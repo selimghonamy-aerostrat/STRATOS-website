@@ -6,7 +6,7 @@ Client stories will be published soon.
 
 ## Developed with airlines
 
-AeroStrat EBT/CBTA and AeroStrat TMS were developed and tested with two regional airlines for more than eight months: 120+ pilots, 250+ cabin crew and 14,000+ grades recorded.
+AeroStrat EBT/CBTA and AeroStrat TMS were developed over ten months, in co-development with two regional airlines: 120+ pilots, 250+ cabin crew and 14,000+ grades recorded.
 
 ## How a pilot project works
 
