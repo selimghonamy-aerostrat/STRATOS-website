@@ -23,7 +23,12 @@ SRC = ROOT / 'md' / 'insights'
 OUT = ROOT / 'insights'
 SITE = 'https://aero-strat.com'
 OG = SITE + '/uploads/brand/og-image.png?v=tm2'
-ORDER = ['ebt-vs-cbta', 'icao-nine-pilot-competencies',
+OG_DIR = ROOT / 'uploads' / 'insights'   # made by scripts/og-insights.mjs
+
+def og_for(slug):
+    return f'{SITE}/uploads/insights/{slug}.png' if (OG_DIR / f'{slug}.png').exists() else OG
+ORDER = ['mixed-vs-baseline-ebt', 'ebt-grading-scale-explained',
+         'ebt-vs-cbta', 'icao-nine-pilot-competencies',
          'easa-ebt-implementation-steps', 'what-is-a-training-management-system']
 INDEX_TITLE = 'Insights: EBT, CBTA and airline training'
 INDEX_DESC = ('Practical guides on evidence-based training, competency-based training and '
@@ -33,6 +38,7 @@ INDEX_DESC = ('Practical guides on evidence-based training, competency-based tra
 def inline(t):
     t = html.escape(t, quote=False)
     t = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t)
+    t = t.replace('[CONFIRM]', '<mark class="confirm">[CONFIRM]</mark>')
     def link(m):
         text, url = m.group(1), m.group(2)
         href = url[len(SITE):] or '/' if url.startswith(SITE) else url
@@ -121,6 +127,7 @@ CSS += """  .lede{font:400 19px/1.65 'Open Sauce One',sans-serif;color:#fff;max-
   nav.site a{color:#fff;text-decoration:none}
   nav.site a[aria-current]{color:#65B1ED}
   @media (max-width:700px){nav.site .opt{display:none}}
+  mark.confirm{background:#FFD84D;color:#001538;font-weight:700;padding:0 4px;border-radius:2px}
 """
 
 def nav(current):
@@ -134,7 +141,7 @@ FOOTER = ('<footer>© 2026 AeroStrat OÜ · Registry code 17638511 · Tallinn, E
           '<a href="/insights">Insights</a> · <a href="/glossary">Glossary</a> · '
           '<a href="/privacy">Privacy notice</a> · <a href="/legal/subprocessors">Sub-processors</a></footer>')
 
-def page(*, title, desc, path, og_type, jsonld, crumbs, body, current):
+def page(*, title, desc, path, og_type, jsonld, crumbs, body, current, og=OG):
     url = SITE + path
     t = html.escape(title); d = html.escape(desc)
     crumb_html = '<nav class="crumbs" aria-label="Breadcrumb">' + '<span aria-hidden="true">›</span>'.join(
@@ -155,13 +162,14 @@ def page(*, title, desc, path, og_type, jsonld, crumbs, body, current):
 <meta property="og:title" content="{t}">
 <meta property="og:description" content="{d}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{OG}">
+<meta property="og:image" content="{og}">
+<meta property="og:image:alt" content="{t}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{t}">
 <meta name="twitter:description" content="{d}">
-<meta name="twitter:image" content="{OG}">
+<meta name="twitter:image" content="{og}">
 <meta name="theme-color" content="#001538">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
@@ -217,14 +225,14 @@ def main():
         crumbs = [('Home', '/'), ('Insights', '/insights'), (a['title'], None)]
         jsonld = {'@context': 'https://schema.org', '@graph': [
             {'@type': 'Article', '@id': SITE + path + '#article', 'headline': a['title'],
-             'description': a['description'], 'image': OG, 'inLanguage': 'en-GB',
+             'description': a['description'], 'image': og_for(a['slug']), 'inLanguage': 'en-GB',
              'datePublished': a['published'], 'dateModified': a.get('reviewed', a['published']),
              'author': {'@id': SITE + '/#organization'}, 'publisher': {'@id': SITE + '/#organization'},
              'mainEntityOfPage': SITE + path, 'isPartOf': {'@id': SITE + '/insights#collection'}},
             breadcrumb([(n, h if h else path) for n, h in crumbs])]}
         (OUT / f"{a['slug']}.html").write_text(page(
             title=a['title'], desc=a['description'], path=path, og_type='article',
-            jsonld=jsonld, crumbs=crumbs, body=body, current='/insights'))
+            jsonld=jsonld, crumbs=crumbs, body=body, current='/insights', og=og_for(a['slug'])))
 
     cards = ''.join(f"""<li><p class="eyebrow">{html.escape(a['eyebrow'])}</p><a href="/insights/{a['slug']}">{html.escape(a['title'])}</a><p>{html.escape(a['description'])}</p></li>""" for a in arts)
     body = f"""  <p class="eyebrow">Insights</p>
@@ -244,7 +252,7 @@ def main():
         breadcrumb([('Home', '/'), ('Insights', '/insights')])]}
     (OUT / 'index.html').write_text(page(title=INDEX_TITLE, desc=INDEX_DESC, path='/insights',
                                          og_type='website', jsonld=jsonld, crumbs=crumbs, body=body,
-                                         current='/insights'))
+                                         current='/insights', og=og_for('index')))
     index_md = f"# {INDEX_TITLE}\n\n> {INDEX_DESC}\n\nCanonical page: {SITE}/insights\n\n" + ''.join(
         f"- [{a['title']}]({SITE}/insights/{a['slug']}.md): {a['description']}\n" for a in arts)
     (SRC / 'index.md').write_text(index_md)
@@ -294,7 +302,10 @@ def main():
     lf = lf.rstrip('\n') + '\n\n<!-- INSIGHTS:START -->\n' + ''.join(
         f"\n---\n\n# {a['title']}\n\nCanonical page: {SITE}/insights/{a['slug']}\n\n{a['body'].strip()}\n" for a in arts) + '<!-- INSIGHTS:END -->\n'
     (ROOT / 'llms-full.txt').write_text(lf)
+    conf = {a['slug']: a['raw'].count('[CONFIRM]') for a in arts if '[CONFIRM]' in a['raw']}
     print('built', len(arts), 'articles + index')
+    if conf:
+        print('WARNING: [CONFIRM] markers still present, do NOT publish to main1:', conf)
 
 if __name__ == '__main__':
     main()

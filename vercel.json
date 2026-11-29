@@ -82,6 +82,22 @@
       "destination": "/md/insights/index.md"
     },
     {
+      "source": "/insights/mixed-vs-baseline-ebt",
+      "destination": "/insights/mixed-vs-baseline-ebt.html"
+    },
+    {
+      "source": "/insights/mixed-vs-baseline-ebt.md",
+      "destination": "/md/insights/mixed-vs-baseline-ebt.md"
+    },
+    {
+      "source": "/insights/ebt-grading-scale-explained",
+      "destination": "/insights/ebt-grading-scale-explained.html"
+    },
+    {
+      "source": "/insights/ebt-grading-scale-explained.md",
+      "destination": "/md/insights/ebt-grading-scale-explained.md"
+    },
+    {
       "source": "/insights/ebt-vs-cbta",
       "destination": "/insights/ebt-vs-cbta.html"
     },
@@ -242,6 +258,32 @@
         {
           "key": "Link",
           "value": "<https://aero-strat.com/insights>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/insights/mixed-vs-baseline-ebt.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://aero-strat.com/insights/mixed-vs-baseline-ebt>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/insights/ebt-grading-scale-explained.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://aero-strat.com/insights/ebt-grading-scale-explained>; rel=\"canonical\""
         }
       ]
     },

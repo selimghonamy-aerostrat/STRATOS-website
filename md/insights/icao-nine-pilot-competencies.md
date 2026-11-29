@@ -3,6 +3,7 @@ title: The ICAO nine pilot competencies explained
 description: The nine pilot competencies used in CBTA and EBT, from application of knowledge to workload management: what each one means, what an instructor looks for, and how they are graded.
 eyebrow: Competencies
 published: 2026-11-29
+reviewed: 2026-11-29
 ---
 # The ICAO nine pilot competencies explained
 
@@ -79,7 +80,7 @@ In an EBT or CBTA session the instructor watches for observable behaviours (OBs)
 
 Separate competency grades turn a check into data. Across a cohort, a training department can see whether a weak result in, for example, workload management belongs to one pilot or to the whole class, and adjust the next recurrent cycle. That is the loop EBT is built on.
 
-[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) grades every check against the nine competencies with all 73 observable behaviours in IATA's wording and numbering, recommends a grade from the evidence, and shows the results for the pilot, the cohort and the fleet. For definitions of the terms used here, see the [EBT and CBTA glossary](https://aero-strat.com/glossary#competencies).
+[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) grades every check against the nine competencies and their 73 observable behaviours, in IATA's wording and numbering [CONFIRM], and shows the results for the pilot, the cohort and the fleet. Where the airline chooses AeroStrat's recommended grading system, it recommends each grade from the recorded evidence; the instructor confirms or changes it. Instructors set every final grade, and AeroStrat's AI analysis never grades pilots. For definitions of the terms used here, see the [EBT and CBTA glossary](https://aero-strat.com/glossary#competencies).
 
 ## Sources
 

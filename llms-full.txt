@@ -532,13 +532,19 @@ Canonical page: https://aero-strat.com/glossary
 
 A way of running recurrent training and assessment for airline pilots, set out by ICAO in its Manual of Evidence-based Training (Doc 9995). Instead of repeating the same list of manoeuvres every check, EBT develops and assesses a pilot's overall capability across the [core competencies](https://aero-strat.com/glossary#competencies), and uses operational and safety data to decide what is trained. [AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) grades every check this way.
 
+Read more: [EBT vs CBTA: what's the difference?](https://aero-strat.com/insights/ebt-vs-cbta)
+
 ### Competency-Based Training and Assessment (CBTA)
 
 Training and assessment built around defined competencies and the standard of performance expected for each, rather than hours completed or items ticked off. ICAO describes the approach in PANS-TRG (Doc 9868). EBT applies CBTA to recurrent pilot training; CBTA also covers cabin crew, instructors and other aviation roles.
 
+Read more: [EBT vs CBTA: what's the difference?](https://aero-strat.com/insights/ebt-vs-cbta)
+
 ### The nine pilot competencies
 
 The competencies ICAO and IATA use to describe pilot performance. Each one is graded on its own, so a training department can see exactly where a pilot, a cohort or a fleet needs work. Application of knowledge (KNO) was added to the original eight.
+
+Read more: [The ICAO nine pilot competencies explained](https://aero-strat.com/insights/icao-nine-pilot-competencies)
 
 1. **PRO:** Application of procedures and compliance with regulations
 2. **KNO:** Application of knowledge
@@ -554,6 +560,8 @@ The competencies ICAO and IATA use to describe pilot performance. Each one is gr
 
 A dimension of human performance that reliably predicts successful performance on the job. A competency shows in behaviours that draw on the relevant knowledge, skills and attitudes, and it is observed and assessed under set conditions.
 
+Read more: [The ICAO nine pilot competencies explained](https://aero-strat.com/insights/icao-nine-pilot-competencies)
+
 ### Competency framework
 
 The set of competencies, descriptions and observable behaviours an airline uses for training and assessment. ICAO publishes a reference framework; each airline adapts it to its own operation and has it accepted by its authority. AeroStrat EBT/CBTA is set up to the airline's own adapted framework and manual.
@@ -561,6 +569,8 @@ The set of competencies, descriptions and observable behaviours an airline uses 
 ### Observable behaviour (OB)
 
 A single, role-related behaviour an instructor can see during a session and record as evidence for a competency grade. Each competency is described by several observable behaviours, for example confirming that information has been understood, under Communication.
+
+Read more: [The ICAO nine pilot competencies explained](https://aero-strat.com/insights/icao-nine-pilot-competencies)
 
 ### Threat and Error Management (TEM)
 
@@ -606,17 +616,25 @@ The type rating instructor (TRI) trains pilots on an aircraft type, in the simul
 
 Traditional recurrent training: "train, then check". Each item is graded satisfactory or unsatisfactory, or pass or fail, against flight tolerances on the authority's form. Most airlines still start here. [AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) supports it natively.
 
+Read more: [How to implement EASA EBT, step by step](https://aero-strat.com/insights/easa-ebt-implementation-steps)
+
 ### EBT principles (Stage 1)
 
 Conventional checking run with EBT methods: "check, then train". A [Day 1](https://aero-strat.com/glossary#day1-day2) check comes first, Day 2 training is planned from its findings, and the nine competencies are graded 1 to 5 as the airline's manual defines.
+
+Read more: [How to implement EASA EBT, step by step](https://aero-strat.com/insights/easa-ebt-implementation-steps)
 
 ### Mixed EBT (Stage 2)
 
 EBT running alongside the conventional programme. Modules include an evaluation phase, manoeuvres and scenario-based training, but the licence is still revalidated by a proficiency check.
 
+Read more: [Mixed vs Baseline EBT: what changes, and when to move](https://aero-strat.com/insights/mixed-vs-baseline-ebt)
+
 ### Baseline EBT (Stage 3)
 
 Recurrent training and assessment fully dedicated to EBT. Licence revalidation runs through the EBT programme instead of a separate proficiency check.
+
+Read more: [Mixed vs Baseline EBT: what changes, and when to move](https://aero-strat.com/insights/mixed-vs-baseline-ebt)
 
 ### Enhanced EBT
 
@@ -628,9 +646,13 @@ Baseline EBT adapted with the airline's own data, such as flight data and safety
 
 The scale an instructor uses to grade each competency. EBT commonly uses five points, 1 to 5, as defined in the airline's manual. AeroStrat EBT/CBTA uses the airline's own scale and scoring rules; its default bands run from S1 Unsatisfactory to S5 Excellent. The instructor always sets the final grade.
 
+Read more: [The EBT grading scale explained](https://aero-strat.com/insights/ebt-grading-scale-explained)
+
 ### Instructor concordance
 
 How closely instructors agree when they grade the same performance, also called inter-rater reliability. Training departments monitor it to keep grading fair and consistent. AeroStrat EBT/CBTA shows each instructor's average grade, updated with every submission.
+
+Read more: [The EBT grading scale explained](https://aero-strat.com/insights/ebt-grading-scale-explained)
 
 ### Remedial training
 
@@ -640,9 +662,13 @@ Extra training given when a competency is not demonstrated to the required stand
 
 Software that plans and tracks crew training: who needs which check or course and when, each person's licences, medicals and validity, and the records an authority audits. [AeroStrat TMS](https://aero-strat.com/tms) does this, configured to the airline's OM-D.
 
+Read more: [What a training management system (TMS) does for an airline](https://aero-strat.com/insights/what-is-a-training-management-system)
+
 ### Validity
 
 The period during which a licence, rating, medical, check or course stays valid. Once it expires, the crew member cannot operate until it is renewed. [AeroStrat TMS](https://aero-strat.com/tms) lists renewals by status: valid, warning, critical, expired or missing.
+
+Read more: [What a training management system (TMS) does for an airline](https://aero-strat.com/insights/what-is-a-training-management-system)
 
 ### Electronic training record (ETR)
 
@@ -710,6 +736,150 @@ Book a walkthrough, send one of your check forms and see how it grades in AeroSt
 - **For AeroStrat EBT/CBTA:** your EBT stage and plans, your check forms, and what AeroStrat needs from you to set up: your forms and competency mapping, your standards, your instructor ranks, and the training managers who receive alerts.
 
 <!-- INSIGHTS:START -->
+
+---
+
+# Mixed vs Baseline EBT: what changes, and when to move
+
+Canonical page: https://aero-strat.com/insights/mixed-vs-baseline-ebt
+
+> Mixed EBT and Baseline EBT are two stages of the same journey. In Mixed EBT, part of the recurrent programme is run as evidence-based training, but the operator and licence proficiency checks stay. In Baseline EBT, the approved EBT programme replaces those checks. Under the EASA rules, an operator needs experience of Mixed EBT before its authority approves Baseline EBT.
+
+## The short answer
+
+| | Mixed EBT | Baseline EBT |
+|---|---|---|
+| EASA basis | Recurrent training and checking under ORO.FC.230, with a portion dedicated to EBT | An EBT programme approved under ORO.FC.231 that replaces ORO.FC.230 |
+| Proficiency checks | OPC and LPC kept | OPC and LPC replaced by the EBT programme |
+| Licence revalidation | Through the proficiency check | Through the EBT programme |
+| Programme content | EBT modules alongside conventional items | Modules built from the assessment and training topics in ORO.FC.232 |
+| What it proves | The airline can run EBT: modules, grading, instructors and data | The airline's EBT system is mature enough to carry revalidation |
+| Authority involvement | Programme changes agreed with the authority, as for any change to recurrent training | Approval of the EBT programme under ORO.FC.231 |
+
+## What Mixed EBT means
+
+Regulation (EU) 2020/2036 brought evidence-based training into the EASA Air Operations rules. It describes a mixed EBT programme as the operator's recurrent training and checking programme under ORO.FC.230, a portion of which is dedicated to EBT but which does not replace the proficiency checks.
+
+In practice, a Mixed EBT session usually looks familiar to crews. The licence and operator proficiency checks are still flown and signed, but part of the recurrent time is used for EBT elements: an evaluation phase flown as a realistic line scenario, manoeuvres training, and scenario-based training aimed at what the evaluation found. Instructors grade the nine pilot competencies alongside the conventional items.
+
+Mixed EBT is where a training department builds the habits Baseline EBT depends on:
+
+- **Grading by behaviour.** Instructors record observable behaviours and grade each competency from the evidence, not from an overall impression.
+- **Instructor concordance.** The department measures whether instructors give the same grade to the same performance, and acts where they drift.
+- **The data loop.** Results by pilot, cohort and fleet start to shape what the next modules focus on.
+- **Programme design.** Modules are planned across a multi-year programme so every competency and training topic is covered.
+
+## What Baseline EBT means
+
+Baseline EBT is recurrent training and checking fully dedicated to EBT, under a programme the authority approves through ORO.FC.231. The separate operator and licence proficiency checks are replaced: the EBT programme itself carries licence revalidation. ORO.FC.232 sets out the assessment and training topics the programme has to cover and at what frequency.
+
+Because checks are no longer flown as stand-alone events, the authority needs confidence in everything underneath them: the programme design, the competence and standardisation of instructors, the grading system, and how the operator collects and uses training data. That is why EASA's transition guidance asks for minimum experience of Mixed EBT before Baseline EBT is approved.
+
+## What changes when you move
+
+1. **The check disappears as a separate event.** Assessment happens inside each EBT module, starting with the evaluation phase.
+2. **Grading carries more weight.** Competency grades are now the evidence for revalidation, so concordance and evidence quality matter more than ever.
+3. **Programme design becomes formal.** Modules, topics and frequencies follow ORO.FC.232 and the approved programme.
+4. **Records must show the whole picture.** The authority will expect to see, for each pilot, which topics were covered, what was found, and how training responded.
+5. **The airline owns the loop.** Training data has to feed back into the programme, and the airline has to show how.
+
+## Are you ready to move? A checklist
+
+- Your instructors grade the nine competencies from observable behaviours, and you can show how consistent they are.
+- You have run EBT modules for long enough to show trends by cohort and fleet, not only single checks.
+- Your module plan covers every competency and every assessment and training topic over the programme.
+- Your records link each grade to the behaviours and scenario behind it, with every change logged.
+- You can point to examples where training data changed what was trained next.
+- You have discussed the plan, the evidence and the timetable with your authority.
+
+If several of these are not yet true, staying in Mixed EBT a little longer is usually the faster route to approval.
+
+## How AeroStrat supports both stages
+
+[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) supports conventional training, EBT principles, Mixed EBT and Baseline EBT natively. Each airline sets its stage with a start date, and every check keeps the rules of the stage it was flown under, so an airline moves up with the same pilots, records and history.
+
+In Mixed and Baseline EBT, an airline can choose AeroStrat's recommended grading system. AeroStrat then recommends each competency grade from the evidence recorded, using fixed rules the airline can see, and suggests a release status from the operator's policy. The instructor confirms or changes every recommendation, and a changed grade needs a written reason. Instructors set every final grade. AeroStrat's AI analysis never grades pilots and never makes safety decisions. See [the EBT grading scale explained](https://aero-strat.com/insights/ebt-grading-scale-explained) for how the recommendation works.
+
+For short definitions, see [Mixed EBT](https://aero-strat.com/glossary#stage-2) and [Baseline EBT](https://aero-strat.com/glossary#stage-3) in the glossary, or the full route in [how to implement EASA EBT, step by step](https://aero-strat.com/insights/easa-ebt-implementation-steps).
+
+## Sources
+
+- Commission Implementing Regulation (EU) 2020/2036, amending Regulation (EU) No 965/2012 on evidence-based training: https://eur-lex.europa.eu/eli/reg_impl/2020/2036/oj/eng
+- Regulation (EU) No 965/2012, Annex III Part-ORO: ORO.FC.230, ORO.FC.231 and ORO.FC.232, with the related AMC and GM.
+- EASA, Evidence-based training (EBT), including the EASA EBT Manual and the guidance on transition to Mixed and Baseline EBT: https://www.easa.europa.eu/evidence-based-training-ebt
+- ICAO, Manual of Evidence-based Training (Doc 9995).
+
+---
+
+# The EBT grading scale explained
+
+Canonical page: https://aero-strat.com/insights/ebt-grading-scale-explained
+
+> In evidence-based training (EBT), each of the nine pilot competencies is graded on a five-point scale, 1 to 5, from the behaviours the instructor observed. The grade looks at the outcome, how well the pilot performed, how many of the expected behaviours were shown and how often. The airline sets the minimum standard, and the instructor always sets the final grade.
+
+## Why EBT grades competencies, not manoeuvres
+
+A conventional proficiency check grades each manoeuvre satisfactory or unsatisfactory against flight tolerances. It shows whether the pilot passed, but not why. EBT grades each competency on its own, so a training department can see exactly where a pilot, a cohort or a fleet needs work, and plan the next training to match.
+
+## The five grades
+
+EASA's guidance for EBT describes performance in four dimensions: the **outcome** of the situation, **how well** the pilot performed, **how many** of the competency's observable behaviours were demonstrated and **how often** they were demonstrated when needed. The grade combines them.
+
+| Grade | In plain English |
+|---|---|
+| 5 | Exemplary. The outcome was enhanced safety, effectiveness and efficiency; all or almost all of the behaviours were shown, always when required. |
+| 4 | Above the expected standard. A good outcome, with most behaviours shown, regularly. |
+| 3 | The expected standard. A safe outcome, with the behaviours that matter shown when needed. |
+| 2 | Below the expected standard but still acceptable. A safe outcome, but some behaviours were missing or shown only sometimes. |
+| 1 | Not acceptable. The behaviours needed were rarely shown, and the outcome was, or could have been, unsafe. |
+
+The exact wording of each grade is defined in the airline's own manual. EASA's guidance treats 2 as the minimum acceptable level of performance and 3 as the average; many airlines set their operator standard at 3, so that a 2 leads to additional training even though it is not a failure.
+
+A competency that was not seen in the session is not graded at all. It is recorded as **not observed**, rather than given a number that the evidence does not support.
+
+## Evidence behind every grade
+
+A grade is only as good as the evidence behind it. In practice that means:
+
+- **Observable behaviours (OBs).** The instructor records which behaviours were seen and which were not seen. Each competency has several.
+- **Threat and error management (TEM).** Where the scenario included threats or errors, the instructor records how they were managed, and the outcome feeds the grade.
+- **More evidence for the extremes.** Low grades in particular should be backed by the specific behaviours that were missing, so the pilot and the next instructor know what to work on.
+
+## Standards and release decisions
+
+Two different questions are answered after a session:
+
+1. **Did each competency meet the standard?** The airline sets an operator standard, usually a minimum grade, and can set an interim standard for the first day of a session pair and a final standard for the second.
+2. **Can the pilot be released to the line?** The release decision follows the airline's policy. A typical policy, based on IATA's example EBT policy, separates pilots who are competent, those who can be released with extra training, those not yet released, and those found not competent. Repeated low grades in the same competency usually lead to tailored training.
+
+## Keeping grades consistent
+
+A five-point scale only works if every instructor uses it the same way. This is called **instructor concordance**, or inter-rater reliability. Training departments monitor each instructor's grades against the fleet, run standardisation sessions, and look again at grading where an instructor is consistently higher or lower than their colleagues. Authorities expect to see this before approving an EBT programme.
+
+## How AeroStrat handles grading
+
+In [AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta), competencies are always graded 1 to 5, or recorded as not observed, whatever scale the airline's form uses for its exercise items. On the exercise items, a U, a Fail or a grade of 1 or 2 needs at least one competency and one observable behaviour recorded as not seen, and a 5 needs at least one behaviour recorded as seen.
+
+An airline can grade with its own grading system, or choose AeroStrat's recommended grading system in Mixed or Baseline EBT. With the recommended system, AeroStrat measures three things for each competency: how often its observations were positive, how many of its behaviours were demonstrated, and the TEM outcome where one was recorded. It places each on the same ladder and recommends the lowest result. It needs at least two pieces of evidence; with less, the screen reads "Insufficient evidence" and the instructor grades directly.
+
+| Share of evidence | 90 % or more | 75 % | 50 % | 25 % | Below 25 % |
+|---|---|---|---|---|---|
+| Recommended grade | 5 | 4 | 3 | 2 | 1 |
+
+These are the default values; each airline can set its own ladder and minimum evidence.
+
+**Worked example (Sample data).** For Workload management, an instructor records four observations, three of them positive (75 %). Four of the competency's behaviours were expected and two were shown (50 %). No TEM outcome applies. The lowest share is 50 %, so the recommended grade is 3. The instructor saw the pilot recover well late in the scenario and changes the grade to 4, writing the reason. The record keeps both the recommendation and the final grade.
+
+The recommendation is a fixed, transparent rule applied to the instructor's own evidence. **Instructors set every final grade.** AeroStrat's AI analysis only drafts report commentary when the airline switches it on, every drafted passage is marked for TRE/TRI validation, and it never grades pilots or makes safety decisions.
+
+For the nine competencies themselves, see [the ICAO nine pilot competencies explained](https://aero-strat.com/insights/icao-nine-pilot-competencies); for short definitions, see [grading scale](https://aero-strat.com/glossary#grading-scale) and [instructor concordance](https://aero-strat.com/glossary#concordance) in the glossary.
+
+## Sources
+
+- Regulation (EU) No 965/2012, Annex III Part-ORO, ORO.FC.231 and its AMC and GM on the EBT grading system and instructor concordance. Example: GM2 ORO.FC.231(d)(1), UK CAA regulatory library: https://regulatorylibrary.caa.co.uk/965-2012/Content/Document%20Structure/03%20ORO/4%20GM/GM2%20ORO%20FC%20231%20d%201%20Evidence-based%20training.htm
+- EASA, Evidence-based training (EBT), including the EASA EBT Manual section on instructor concordance and the grading system: https://www.easa.europa.eu/evidence-based-training-ebt
+- ICAO, Manual of Evidence-based Training (Doc 9995).
+- IATA, example EBT policy and guidance on competency grading.
 
 ---
 
@@ -863,7 +1033,7 @@ In an EBT or CBTA session the instructor watches for observable behaviours (OBs)
 
 Separate competency grades turn a check into data. Across a cohort, a training department can see whether a weak result in, for example, workload management belongs to one pilot or to the whole class, and adjust the next recurrent cycle. That is the loop EBT is built on.
 
-[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) grades every check against the nine competencies with all 73 observable behaviours in IATA's wording and numbering, recommends a grade from the evidence, and shows the results for the pilot, the cohort and the fleet. For definitions of the terms used here, see the [EBT and CBTA glossary](https://aero-strat.com/glossary#competencies).
+[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) grades every check against the nine competencies and their 73 observable behaviours, in IATA's wording and numbering [CONFIRM], and shows the results for the pilot, the cohort and the fleet. Where the airline chooses AeroStrat's recommended grading system, it recommends each grade from the recorded evidence; the instructor confirms or changes it. Instructors set every final grade, and AeroStrat's AI analysis never grades pilots. For definitions of the terms used here, see the [EBT and CBTA glossary](https://aero-strat.com/glossary#competencies).
 
 ## Sources
 
@@ -946,7 +1116,7 @@ Review results every cycle. Adjust scenarios and emphasis when cohort data shows
 - **Evidence of the loop.** Examples where cohort data changed what was trained next.
 - **One source of truth.** Forms, records and validity in one place, so an audit does not depend on spreadsheets.
 
-[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) supports every stage natively, from conventional checks to Baseline EBT, on the same pilot records, and each airline moves up stages with its history intact. [AeroStrat TMS](https://aero-strat.com/tms) tracks validity and plans the recurrent programme. See the [implementation stages in the glossary](https://aero-strat.com/glossary#stages) for short definitions.
+[AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta) supports every stage natively, from conventional checks to Baseline EBT, on the same pilot records, and each airline moves up stages with its history intact. [AeroStrat TMS](https://aero-strat.com/tms) tracks validity and plans the recurrent programme [CONFIRM]. See the [implementation stages in the glossary](https://aero-strat.com/glossary#stages) for short definitions.
 
 ## Sources
 
@@ -1013,7 +1183,7 @@ Many airlines use both: the LMS delivers the e-learning, and the TMS records the
 
 ## How AeroStrat approaches it
 
-[AeroStrat TMS](https://aero-strat.com/tms) manages pilot validity (licences, medicals, checks and courses), planning, recurrent training, records and audit in one system, configured to each airline's OM-D and authority. It gives planners a daily action list of renewals by status, and shares one crew list and one pilot record with [AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta), so competency grades and validity sit together. See [how the two work together](https://aero-strat.com/solutions), or the [glossary](https://aero-strat.com/glossary#tms) for short definitions of TMS, validity and training records.
+[AeroStrat TMS](https://aero-strat.com/tms) manages pilot validity (licences, medicals, checks and courses), planning, recurrent training, records and audit in one system, configured to each airline's OM-D and authority [CONFIRM]. It gives planners a daily action list of renewals by status [CONFIRM], and shares one crew list and one pilot record with [AeroStrat EBT/CBTA](https://aero-strat.com/ebt-cbta), so competency grades and validity sit together [CONFIRM]. See [how the two work together](https://aero-strat.com/solutions), or the [glossary](https://aero-strat.com/glossary#tms) for short definitions of TMS, validity and training records.
 
 ## Sources
 
