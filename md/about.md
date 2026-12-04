@@ -1,6 +1,6 @@
 # About AeroStrat
 
-> AeroStrat is a next-generation aviation technology company based in Tallinn, Estonia, building one connected ecosystem for airline operations: training, safety and compliance, flight operations, maintenance and engineering, and network planning. Its team pairs 25+ years of experience in the aviation sector with deep technology expertise. It started with training, where AeroStrat EBT/CBTA and AeroStrat TMS are live today.
+> AeroStrat is a next-generation aviation technology company based in Tallinn, Estonia, building one connected, AI-native ecosystem for airline operations: training, safety and compliance, flight operations, maintenance and engineering, and network planning. Its team pairs 25+ years of experience in the aviation sector with deep technology expertise. It started with training, where AeroStrat EBT/CBTA and AeroStrat TMS are live today.
 
 Canonical page: https://aero-strat.com/about
 
@@ -12,6 +12,18 @@ Canonical page: https://aero-strat.com/about
 - **Experience:** 25+ years of experience in the aviation sector. Flight operations, crew training, regulation and oversight, seen from inside the airline.
 - **Expertise:** Deep technology. Software engineering, data and analytics, delivered as secure systems an airline can rely on every day.
 - **Base:** Tallinn, Estonia. Founded in 2026. A team of six working with airlines and their authorities.
+
+## Official profiles
+
+- LinkedIn: https://www.linkedin.com/company/aero-strat
+- Estonian e-Business Register: https://ariregister.rik.ee/eng/company/17638511
+- Dealroom: https://app.dealroom.co/companies/aerostrat
+- Wellfound: https://wellfound.com/company/aerostrat-1
+- F6S: https://www.f6s.com/aerostrat-ou
+- VC4A: https://vc4a.com/ventures/aerostrat/
+- StartupList Africa: https://startuplist.africa/startups/aerostrat
+
+Not to be confused with: Aerostrat, the US aviation maintenance-software company owned by AAR. AeroStrat OÜ (Tallinn, Estonia) is a separate, unrelated company.
 
 ## Products
 
